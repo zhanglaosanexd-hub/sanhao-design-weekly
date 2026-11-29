@@ -9,7 +9,7 @@
     <link>https://sanhao-design-weekly.pages.dev/</link>
     <description>每周整理设计、品牌、工具与 AI 领域的观察、案例和灵感。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 23 Nov 2026 08:09:12 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:23:59 +0800</lastBuildDate>
     <generator>Sanhao Design Weekly</generator>
     <ttl>1440</ttl>
     <atom:link
@@ -24,6 +24,41 @@
       <width>144</width>
       <height>144</height>
     </image>
+
+    <item>
+      <title>三号设计周刊 Vol.47</title>
+      <link>https://sanhao-design-weekly.pages.dev/?issue=47</link>
+      <guid isPermaLink="true">https://sanhao-design-weekly.pages.dev/?issue=47</guid>
+      <pubDate>Mon, 30 Nov 2026 05:23:59 +0800</pubDate>
+      <description><![CDATA[
+        本期整理 13 条行业观察、AI 工具、品牌创意与设计研究，关注 Zero 品牌、
+        手工感设计、Adobe Agent、Canva 趋势、定格动画和设计草稿。
+      ]]></description>
+      <content:encoded><![CDATA[
+        <p>当 AI 成为常态，设计开始重新寻找自己。</p>
+        <ul>
+          <li><a href="https://helpx.adobe.com/genuine/restricted-adobe-app-access-faq.html">Adobe 正版授权警告，设计师的工具成本再度引发讨论</a></li>
+          <li><a href="https://www.fastcompany.com/91584397/ai-fears-are-fueling-the-handmade-branding-trend-technology-ai-fear-handmade-design">AI 冲击下，传统设计的「文艺复兴」</a></li>
+          <li><a href="https://www.europeana.eu/en/stories/how-to-pay-homage-to-the-past-with-three-nostalgic-design-trends">从历史中寻找未来，复古设计的重新流行</a></li>
+          <li><a href="https://news.adobe.com/news/2026/11/adobe-transforms-creative-cloud-tools">Adobe 正在将 Creative Cloud 改造成 Agent 工作流</a></li>
+          <li><a href="https://www.canva.com/newsroom/news/canva-2027-design-trends/">Canva 发布 2027 年设计趋势报告</a></li>
+          <li><a href="https://www.canva.com/newsroom/news/ai-controls-canva/">Canva 允许用户主动关闭生成式 AI 功能</a></li>
+          <li><a href="https://www.creativeboom.com/news/whats-the-answer-to-a-sea-of-lookalike-ai-brands-a-fossilised-typewriter-a-flight-delay-and-some-hand-drawn-cave-art-of-course/">当所有 AI 品牌都长得一样，Zero 如何做出差异化？</a></li>
+          <li><a href="https://www.creativeboom.com/news/camille-walala-is-covering-a-lyon-metro-station-in-30000-hand-made-tiles/">用 30,000 块手工瓷砖打造一座地铁站</a></li>
+          <li><a href="https://www.wsj.com/cmo-today/ai-is-stuck-on-fast-forward-the-ad-industry-is-turning-to-stop-motion-33529734">广告行业正在重新拥抱定格动画</a></li>
+          <li><a href="https://www.creativeboom.com/news/visa-has-a-new-look-by-base-design-so-whats-actually-changed/">Visa 品牌视觉焕新，由 Base Design 操刀</a></li>
+          <li><a href="https://ifdesign.com/en/trend-report">iF Design 2026 设计趋势报告：趋势与反趋势</a></li>
+          <li><a href="https://designlab.com/blog/ai-in-ux-product-design-trends-2026">2026 年 UX 与产品设计领域的 AI 使用调查</a></li>
+          <li><a href="https://www.bankerwessel.com/work/process-second-edition">重新看看设计师的草稿：《Process》</a></li>
+        </ul>
+        <p><a href="https://www.yuque.com/zhanglaosan-bz7nq/blot0b/vdgmccurf40wpmfx?singleDoc">阅读语雀完整原刊</a></p>
+      ]]></content:encoded>
+      <enclosure
+        url="https://sanhao-design-weekly.pages.dev/assets/vol47-zero-brand.png"
+        length="1564424"
+        type="image/png"
+      />
+    </item>
 
     <item>
       <title>三号设计周刊 Vol.46</title>

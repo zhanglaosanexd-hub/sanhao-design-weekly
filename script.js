@@ -1,4 +1,128 @@
 const issues = {
+  47: {
+    issue: "ISSUE 047",
+    range: "11.23—11.29",
+    date: "2026 年 11 月 30 日 / 星期一",
+    datetime: "2026-11-30",
+    likes: 47,
+    headline: "碎片带来灵感，<br />整理形成认知，连接构成体系。",
+    note: "本刊记录每周体验设计中的发现与思考，为后续知识库建设和设计研究积累素材。",
+    source: "https://www.yuque.com/zhanglaosan-bz7nq/blot0b/vdgmccurf40wpmfx?singleDoc",
+    lead: {
+      category: "01 / 品牌与创意设计",
+      meta: "A DISTINCTIVE AI BRAND",
+      title: "当所有 AI 品牌都长得一样，Zero 如何做出差异化？",
+      description: "设计工作室 Verve 为 AI 初创公司 Zero 打造了一套颇具辨识度的品牌视觉，没有沿用常见的科技渐变和抽象几何图形，而是从打字机化石、史前文明和洞穴壁画中寻找灵感。设计师先进行手绘创作，再利用 Figma Weave 延展统一艺术方向下的视觉内容。",
+      image: "./assets/vol47-zero-brand.png",
+      alt: "当所有 AI 品牌都长得一样，Zero 如何做出差异化？",
+      url: "https://www.creativeboom.com/news/whats-the-answer-to-a-sea-of-lookalike-ai-brands-a-fossilised-typewriter-a-flight-delay-and-some-hand-drawn-cave-art-of-course/"
+    },
+    briefing: [
+      {
+        title: "Adobe 正版授权警告，设计师的工具成本再度引发讨论",
+        tag: "行业观察",
+        description: "最近身边不少设计师反馈，Adobe 软件出现正版授权警告弹窗，部分未经授权的软件甚至无法正常使用。Adobe 官方在今年 9 月更新的说明中明确，无法通过正版验证的应用可能会被限制访问，不过目前尚未有官方消息证实上周针对所有高版本软件进行了统一的检测升级。",
+        url: "https://helpx.adobe.com/genuine/restricted-adobe-app-access-faq.html"
+      },
+      {
+        title: "Canva 允许用户主动关闭生成式 AI 功能",
+        tag: "AI 与设计工具",
+        description: "当大多数软件都在想方设法增加 AI 功能时，Canva 在 11 月 19 日推出了两个新的 AI 控制选项，允许用户关闭生成式 AI 功能，以及减少素材库中出现的 AI 生成内容，同时不影响已有的设计作品。",
+        url: "https://www.canva.com/newsroom/news/ai-controls-canva/"
+      },
+      {
+        title: "Visa 品牌视觉焕新，由 Base Design 操刀",
+        tag: "品牌与创意设计",
+        description: "Base Design 为 Visa 打造的视觉系统延续标志性的蓝色与黄色，探索品牌在不同传播场景中的表达。对于拥有长期品牌资产的成熟企业，品牌升级也可以在保持识别度的同时，为现有视觉体系注入新的表达能力。",
+        url: "https://www.creativeboom.com/news/visa-has-a-new-look-by-base-design-so-whats-actually-changed/"
+      },
+      {
+        title: "2026 年 UX 与产品设计领域的 AI 使用调查",
+        tag: "设计研究与资源",
+        description: "Designlab 发布的 2026 年 AI 与产品设计研究报告，基于超过 200 名 UX 和产品设计师的调查反馈，讨论了 AI 工具使用、工作流程变化以及设计团队面临的新挑战。相比单纯关注 AI 能够生成什么，这份报告更适合帮助我们了解设计师如何在真实工作中使用 AI，以及设计岗位正在发生怎样的变化。 推荐 UX、UI、产品设计师和设计团队管理者阅读。（群内已发）",
+        url: "https://designlab.com/blog/ai-in-ux-product-design-trends-2026"
+      }
+    ],
+    quote: "我们真正应该重新审视的，或许不是某一种设计风格，而是自己为什么这样设计。",
+    stories: [
+      {
+        type: "wide",
+        category: "02 / 行业观察",
+        meta: "HANDMADE BRANDING",
+        title: "AI 冲击下，传统设计的「文艺复兴」",
+        description: "Fast Company 此前发表了一篇关于手工感品牌设计趋势的文章。随着 AI 生成图像逐渐普及，越来越多品牌尝试通过手绘插画、不规则字体、纸张纹理和具有个人痕迹的视觉语言，强调自身的真实感。",
+        image: "./assets/vol47-handmade-branding.png",
+        alt: "AI 冲击下，传统设计的「文艺复兴」",
+        url: "https://www.fastcompany.com/91584397/ai-fears-are-fueling-the-handmade-branding-trend-technology-ai-fear-handmade-design"
+      },
+      {
+        category: "03 / AI 与设计工具",
+        meta: "CREATIVE AGENT WORKFLOW",
+        title: "Adobe 正在将 Creative Cloud 改造成 Agent 工作流",
+        description: "在本月的 Adobe MAX 2026 上，Adobe 公布了面向专业创作者的 Agent 工作流，并预览了 Photoshop、Illustrator、Premiere 和 After Effects 的本地 MCP 集成能力。未来，第三方 AI Agent 可以直接参与本地设计项目的编辑，并在原生工程文件中进行修改。",
+        image: "./assets/vol47-adobe-agent.png",
+        alt: "Adobe 正在将 Creative Cloud 改造成 Agent 工作流",
+        url: "https://news.adobe.com/news/2026/11/adobe-transforms-creative-cloud-tools"
+      },
+      {
+        category: "04 / AI 与设计工具",
+        meta: "MAKE IT REAL",
+        title: "Canva 发布 2027 年设计趋势报告",
+        description: "Canva 发布了 2027 年设计趋势报告，主题为「Make it real, make it yours」，强调真实感、个性化和个人表达。根据 Canva 平台数据，Whimsy（奇趣风格）相关搜索增长了 720%，Junk Journal（拼贴手账）增长了 249%。",
+        image: "./assets/vol47-canva-trends.png",
+        alt: "Canva 发布 2027 年设计趋势报告",
+        url: "https://www.canva.com/newsroom/news/canva-2027-design-trends/"
+      },
+      {
+        type: "wide",
+        category: "05 / 品牌与创意设计",
+        meta: "HANDMADE PUBLIC SPACE",
+        title: "用 30,000 块手工瓷砖打造一座地铁站",
+        description: "艺术家 Camille Walala 正在为法国里昂都市区的 Flachet 地铁站进行视觉改造，计划使用 30,000 块手工瓷砖，将篮球元素、几何图案与鲜明的色彩融入公共空间。其设计风格也延续了孟菲斯设计运动中极具表现力的视觉语言。",
+        image: "./assets/vol47-walala-metro.png",
+        alt: "用 30,000 块手工瓷砖打造一座地铁站",
+        url: "https://www.creativeboom.com/news/camille-walala-is-covering-a-lyon-metro-station-in-30000-hand-made-tiles/"
+      },
+      {
+        category: "06 / 品牌与创意设计",
+        meta: "STOP-MOTION CRAFT",
+        title: "广告行业正在重新拥抱定格动画",
+        description: "《华尔街日报》本月报道，随着消费者对 AI 生成广告产生审美疲劳和信任疑虑，部分品牌开始重新采用定格动画、黏土动画、手绘插画与实体道具制作。Apple、Levi's、Prada、Loewe 等品牌近期都出现了相关创作案例。",
+        image: "./assets/vol47-stop-motion.png",
+        alt: "广告行业正在重新拥抱定格动画",
+        url: "https://www.wsj.com/cmo-today/ai-is-stuck-on-fast-forward-the-ad-industry-is-turning-to-stop-motion-33529734"
+      },
+      {
+        type: "wide",
+        category: "07 / 设计研究与资源",
+        meta: "TRENDS & COUNTERTRENDS",
+        title: "iF Design 2026 设计趋势报告：趋势与反趋势",
+        description: "iF Design 发布的 2026 年设计趋势报告，从技术、社会和环境变化出发，讨论了多组设计趋势与反趋势。其中一个值得产品设计师关注的观点是：当所有产品都在追求更少的操作、更快的反馈和更低的使用门槛时，适当的体验摩擦是否也能创造参与感、仪式感和情感价值？",
+        image: "./assets/vol47-if-trends.png",
+        alt: "iF Design 2026 设计趋势报告：趋势与反趋势",
+        url: "https://ifdesign.com/en/trend-report"
+      },
+      {
+        type: "wide",
+        category: "08 / 设计研究与资源",
+        meta: "VISUAL JOURNEYS",
+        title: "重新看看设计师的草稿：《Process》",
+        description: "最后推荐一本几年前出版的设计书籍，《Process: Visual Journeys in Graphic Design》。瑞典设计工作室 BankerWessel 在书中展示了大量品牌标志的设计草稿、修改过程和创作注释，第二版包含超过 1,500 张草图。 在 AI 可以一次性生成几十套设计方案的今天，重新看看这些曾经被反复修改、推翻和重新构思的草稿，或许能帮助我们重新理解设计的过程，以及设计师为什么做出某个决定。",
+        image: "./assets/vol47-process-sketches.png",
+        alt: "重新看看设计师的草稿：《Process》",
+        url: "https://www.bankerwessel.com/work/process-second-edition"
+      },
+      {
+        category: "09 / 行业观察",
+        meta: "HISTORICAL INSPIRATION",
+        title: "从历史中寻找未来，复古设计的重新流行",
+        description: "欧洲数字文化遗产平台 Europeana 整理了三种从历史文化中汲取灵感的设计趋势，包括古董饰物、中世纪视觉语言等，并提供了相应的历史素材检索思路。相比不断追逐最新的 AI 视觉风格，从历史档案、艺术作品和传统工艺中寻找灵感，或许更有助于建立自己的视觉语言。",
+        image: "./assets/vol47-europeana-retro.png",
+        alt: "从历史中寻找未来，复古设计的重新流行",
+        url: "https://www.europeana.eu/en/stories/how-to-pay-homage-to-the-past-with-three-nostalgic-design-trends"
+      }
+    ]
+  },
   46: {
     issue: "ISSUE 046",
     range: "11.16—11.22",
@@ -3286,7 +3410,7 @@ const requestedIssue = new URLSearchParams(window.location.search).get("issue");
 const initialIssue =
   requestedIssue && issues[requestedIssue]
     ? requestedIssue
-    : select?.value || "46";
+    : select?.value || "47";
 if (select) {
   select.value = initialIssue;
 }
