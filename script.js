@@ -1,4 +1,182 @@
 const issues = {
+  48: {
+    issue: "ISSUE 048",
+    range: "11.30—12.06",
+    date: "2026 年 12 月 6 日 / 星期日",
+    datetime: "2026-12-06",
+    likes: 48,
+    headline: "碎片带来灵感，<br />整理形成认知，连接构成体系。",
+    note: "本刊记录每周体验设计中的发现与思考，为后续知识库建设和设计研究积累素材。",
+    source: "https://www.yuque.com/zhanglaosan-bz7nq/blot0b/sgqeo74svvvrps4n?singleDoc",
+    lead: {
+      category: "01 / 2026 年度报告观察",
+      meta: "2026 WRAPPED",
+      title: "Spotify Wrapped 2026：让音乐数据成为个人故事",
+      description: "一年一度的 Spotify Wrapped 正式上线。今年在延续个性化音乐数据和视觉叙事的基础上，加入了匿名音乐搭子、艺术家收藏卡片以及跨年度音乐回顾等新体验。Spotify Wrapped 的魅力，始终在于它能够将普通的用户行为数据转化为具有个人认同感和社交传播价值的内容。",
+      image: "./assets/vol48-spotify-wrapped.png",
+      alt: "Spotify Wrapped 2026：让音乐数据成为个人故事",
+      url: "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/"
+    },
+    briefing: [
+      {
+        title: "Wikipedia Year in Review：记录一年的知识探索",
+        tag: "2026 年度报告观察",
+        description: "Wikipedia 于 12 月 1 日上线 2026 年度报告，通过动画和互动页面回顾用户的阅读与编辑行为。比较特别的是，Wikipedia 还公开了年度报告的产品目标、设计思路和留存指标，为设计师提供了一份值得参考的真实产品研究案例。",
+        url: "https://wikimediafoundation.org/what-we-do/wikipedia-year-in-review/"
+      },
+      {
+        title: "Deezer & Amazon Music：年度报告的不同表达",
+        tag: "2026 年度报告观察",
+        description: "Deezer 今年将 AI 生成音乐纳入年度回顾，告诉用户自己的收听记录中是否包含 AI 音乐；Amazon Music 则延续音乐节主题，将用户的音乐偏好转化为专属音乐节阵容、身份标签和个性化海报。相似的数据，不同的创意表达，值得放在一起对比研究。",
+        url: "https://newsroom-deezer.com/2026/11/my-deezer-year-global-music/",
+        relatedLinks: [
+          {
+            label: "查看 Amazon Music 年度报告",
+            url: "https://www.aboutamazon.com/news/entertainment/amazon-music-delivered-streaming-insights"
+          }
+        ]
+      },
+      {
+        title: "抖音正式推出 CLI，向 AI Agent 开放产品能力",
+        tag: "AI 与产品体验",
+        description: "抖音开放平台正式推出抖音 CLI、AI 分身 CLI 及兴趣卡 CLI。用户可以通过 Codex、豆包等支持的 AI Agent，在授权后完成作品分析、内容发布以及兴趣卡创作等操作。相比工具本身，我更关注的是抖音开始向 Agent 开放产品能力，这或许是传统 GUI 产品向新型交互方式演进的一个典型案例。",
+        url: "https://mp.weixin.qq.com/s/mAeC7NnNPMk0-TZD9IJoAw"
+      },
+      {
+        title: "OpenAI Dots：从 AI 对话工具到持续工作的个人助理",
+        tag: "AI 与产品体验",
+        description: "OpenAI 本周宣布将 Dots 开放给更多 ChatGPT 用户。与传统的即时问答不同，Dots 可以持续了解用户的需求，在对话之外推进任务，并结合连接的应用提供主动协助。当 AI 从被动响应走向持续服务，产品的信息架构、任务反馈、用户授权与信任机制也需要重新思考。",
+        url: "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+      },
+      {
+        title: "D&AD 2026 创意人才报告：正在变化的设计职业入口",
+        tag: "行业研究与年度精选",
+        description: "D&AD 发布了最新的 New Blood Early Careers Report，汇集了 3,444 名新生代创意人才、45 名行业从业者及 20 名教育工作者的观点，探讨 AI、职业发展、教育体系及初级创意岗位正在经历的变化。对于正在进入设计行业的年轻人，以及关注团队人才培养的设计从业者来说，这是一份值得阅读的研究报告。",
+        url: "https://www.dandad.org/insights/learning/emerging-creative-report"
+      },
+      {
+        title: "Apple 公布 2026 年度最佳 App 与游戏",
+        tag: "行业研究与年度精选",
+        description: "Apple 正式公布 2026 App Store Awards 获奖名单，共有 17 款应用与游戏获得年度荣誉，覆盖多个设备平台及文化影响力类别。对于产品设计师来说，每年的 App Store Awards 都是一份不错的产品体验参考清单，值得挑选其中感兴趣的产品进行深度体验。",
+        url: "https://www.apple.com/hk/en/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/"
+      }
+    ],
+    quote: "保持好奇，持续输入，认真生活。",
+    stories: [
+      {
+        type: "wide",
+        category: "02 / 2026 年度报告观察",
+        meta: "REPLAY ALL TIME",
+        title: "Apple Music Replay ’26：不止于一年的音乐回忆",
+        description: "Apple Music 发布了全新设计的年度音乐回顾，并首次推出 Replay All Time，用户可以查看自使用 Apple Music 以来的完整音乐收听记录。从单次年度运营活动，到长期积累的个人音乐档案，Apple 正在进一步拓展年度报告的产品价值。",
+        image: "./assets/vol48-apple-music-replay.png",
+        alt: "Apple Music Replay ’26：不止于一年的音乐回忆",
+        url: "https://www.apple.com/tw/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+        relatedLinks: [
+          {
+            label: "体验 Apple Music Replay",
+            url: "https://replay.music.apple.com/"
+          }
+        ]
+      },
+      {
+        category: "03 / 2026 年度报告观察",
+        meta: "YOUR YEAR IN VIDEO",
+        title: "YouTube & YouTube Music：年度兴趣与音乐回顾",
+        description: "YouTube 正式推出 2026 Recap，通过互动卡片展示用户一年来的观看兴趣、创作者偏好和内容消费习惯；YouTube Music 则提供更加深入的音乐回顾体验。相比单纯呈现观看和收听时长，这类设计更强调用户兴趣与个人身份之间的联系。",
+        image: "./assets/vol48-youtube-recap.png",
+        alt: "YouTube & YouTube Music：年度兴趣与音乐回顾",
+        url: "https://blog.youtube/news-and-events/youtube-recap-2026/",
+        relatedLinks: [
+          {
+            label: "查看 YouTube Music 回顾",
+            url: "https://music.youtube.com/recap"
+          }
+        ]
+      },
+      {
+        category: "04 / 2026 年度报告观察",
+        meta: "PODCASTS REPLAY",
+        title: "Apple Podcasts 首次推出年度报告",
+        description: "今年，Apple 将 Replay 体验扩展到了播客产品。用户可以通过个性化报告回顾自己的收听习惯、喜爱的节目及年度播客时光。随着越来越多内容型产品推出年度总结，个人数字生活正在以更加直观的方式被记录下来。",
+        image: "./assets/vol48-apple-podcasts-replay.png",
+        alt: "Apple Podcasts 首次推出年度报告",
+        url: "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/"
+      },
+      {
+        category: "05 / 视觉与品牌设计",
+        meta: "AQUA SPLASH 2027",
+        title: "Pantone 公布 2027 年度代表色：Aqua Splash",
+        description: "Pantone 正式公布 2027 年度代表色——PANTONE 14-4812 Aqua Splash。一种清新、富有活力的蓝绿色，试图在自然、科技与情绪体验之间建立联系。官方同步推出了配色方案和产品应用案例，感兴趣的设计师可以提前收藏。",
+        image: "./assets/vol48-pantone-aqua-splash.png",
+        alt: "Pantone 公布 2027 年度代表色：Aqua Splash",
+        url: "https://www.pantone.com/color-of-the-year/2027",
+        relatedLinks: [
+          {
+            label: "查看官方配色方案",
+            url: "https://www.pantone.com/na/en-us/articles/color-of-the-year/pantone-color-of-the-year-2027-aqua-splash-color-palettes"
+          }
+        ]
+      },
+      {
+        category: "06 / 视觉与品牌设计",
+        meta: "HANDMADE MOTION",
+        title: "BUCK：一场关于手工创意的动画实验",
+        description: "BUCK Sydney 为 NodeFest 2026 创作了一支以 Handmade 为主题的开场动画。丰富的色彩、充满趣味的几何造型与具有手工感的视觉表达，共同构建了一个生动的创意世界。在 AI 生成内容越来越普及的今天，这类强调创作过程与个人表达的作品也显得格外有趣。",
+        image: "./assets/vol48-buck-nodefest.png",
+        alt: "BUCK：一场关于手工创意的动画实验",
+        url: "https://vimeo.com/1249503091"
+      },
+      {
+        type: "wide",
+        category: "07 / 视觉与品牌设计",
+        meta: "BUILT TO BLOOM",
+        title: "一个拥有近 200 年历史的园艺机构品牌焕新",
+        description: "Smith & Diction 为成立于 1827 年的 Pennsylvania Horticultural Society 打造了全新的视觉识别系统。设计将植物生长的形态融入品牌字标，并延伸出丰富的植物插画体系，在保留机构历史底蕴的同时，建立了更加鲜明且富有生命力的品牌形象。",
+        image: "./assets/vol48-phs-identity.png",
+        alt: "一个拥有近 200 年历史的园艺机构品牌焕新",
+        url: "https://bpando.org/2026/12/01/smith-diction-gives-pennsylvania-horticultural-society-an-iconic-identity-thats-built-to-bloom/"
+      },
+      {
+        category: "08 / 视觉与品牌设计",
+        meta: "ROOTS BEFORE ROCKETS",
+        title: "LOT61：从城市文化中寻找品牌设计的根",
+        description: "设计机构 Smörgåsbord 为阿姆斯特丹精品咖啡品牌 LOT61 带来了新的品牌包装设计。项目从品牌自身的历史、地域文化与建筑语言中寻找灵感，而不是简单追随精品咖啡行业的流行视觉风格。一个关于品牌如何建立自身辨识度的不错案例。",
+        image: "./assets/vol48-lot61-coffee.png",
+        alt: "LOT61：从城市文化中寻找品牌设计的根",
+        url: "https://bpando.org/2026/12/02/roots-before-rockets-lot61-coffee-packaging/"
+      },
+      {
+        type: "wide",
+        category: "09 / 视觉与品牌设计",
+        meta: "TYPE AGAINST AI",
+        title: "Sans AI：一款试图抵抗 AI 读取的字体",
+        description: "澳大利亚皇家墨尔本理工大学（RMIT）联合相关创意机构推出了一款名为 Sans AI 的实验性字体，尝试在保留人类阅读能力的同时，增加机器识别文字的难度。虽然它并不能彻底阻止 AI 抓取，但从字体设计的角度探讨数字内容保护，本身就是一个很有意思的方向。",
+        image: "./assets/vol48-sans-ai.png",
+        alt: "Sans AI：一款试图抵抗 AI 读取的字体",
+        url: "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+      },
+      {
+        category: "10 / AI 与产品体验",
+        meta: "DESIGN SYSTEM DRIFT",
+        title: "Figma：如何避免 AI 让设计系统逐渐失控？",
+        description: "Figma 本周发布了一篇关于 Design System Drift（设计系统偏移）的文章，讨论在 AI Coding 工作流中，生成的界面如何逐渐偏离原有的组件、设计变量及使用规范。当界面生成变得越来越容易，设计系统的可维护性、规则表达和一致性管理，反而变得更加重要。",
+        image: "./assets/vol48-figma-design-system.png",
+        alt: "Figma：如何避免 AI 让设计系统逐渐失控？",
+        url: "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/"
+      },
+      {
+        type: "feature",
+        category: "11 / 2026 年度报告观察",
+        meta: "APP RECAP ARCHIVE",
+        title: "历年 App 年度报告合集，继续更新中",
+        description: "从本期开始，持续收集国内外产品的年度报告、交互录屏、视觉素材，以及产品团队的官方年度总结，并陆续整理到历年 App 年度报告合集。欢迎一起补充这份设计档案。",
+        image: "./assets/vol48-app-recap-archive.png",
+        alt: "历年 App 年度报告合集网页",
+        url: "https://inspo-design.pages.dev/?tab=app-recap"
+      }
+    ]
+  },
   47: {
     issue: "ISSUE 047",
     range: "11.23—11.29",
@@ -3395,6 +3573,7 @@ const storyPreviewCategory = document.querySelector("[data-preview-category]");
 const storyPreviewTitle = document.querySelector("[data-preview-title]");
 const storyPreviewAuthor = document.querySelector("[data-preview-author]");
 const storyPreviewDescription = document.querySelector("[data-preview-description]");
+const storyPreviewRelated = document.querySelector("[data-preview-related]");
 const storyPreviewSource = document.querySelector("[data-preview-source]");
 const storyPreviewModule = document.querySelector("[data-preview-module]");
 const storyPreviewStyle = document.querySelector("[data-preview-style]");
@@ -3410,7 +3589,7 @@ const requestedIssue = new URLSearchParams(window.location.search).get("issue");
 const initialIssue =
   requestedIssue && issues[requestedIssue]
     ? requestedIssue
-    : select?.value || "47";
+    : select?.value || "48";
 if (select) {
   select.value = initialIssue;
 }
@@ -3465,6 +3644,9 @@ function createStoryPreviewPayload(item, options = {}) {
     image: item.image || options.image || "",
     video: item.video || options.video || "",
     alt: item.alt || item.title || options.alt || "内容预览图",
+    relatedLinks: Array.isArray(item.relatedLinks)
+      ? item.relatedLinks.filter((link) => link.label && /^https?:\/\//.test(link.url))
+      : [],
     url,
   };
 }
@@ -3533,6 +3715,18 @@ function openStoryPreview(payload) {
   setStoryPreviewText(storyPreviewTitle, payload.title);
   setStoryPreviewText(storyPreviewAuthor, payload.author);
   setStoryPreviewText(storyPreviewDescription, payload.description);
+  if (storyPreviewRelated) {
+    storyPreviewRelated.replaceChildren();
+    for (const link of payload.relatedLinks || []) {
+      const anchor = document.createElement("a");
+      anchor.href = link.url;
+      anchor.target = "_blank";
+      anchor.rel = "noreferrer";
+      anchor.textContent = `${link.label} ↗`;
+      storyPreviewRelated.append(anchor);
+    }
+    storyPreviewRelated.hidden = storyPreviewRelated.childElementCount === 0;
+  }
   setStoryPreviewText(storyPreviewSource, payload.source);
   setStoryPreviewText(storyPreviewModule, payload.module);
   setStoryPreviewText(storyPreviewStyle, payload.style);

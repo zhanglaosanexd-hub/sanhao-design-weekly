@@ -9,7 +9,7 @@
     <link>https://sanhao-design-weekly.pages.dev/</link>
     <description>每周整理设计、品牌、工具与 AI 领域的观察、案例和灵感。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:23:59 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:56:37 +0800</lastBuildDate>
     <generator>Sanhao Design Weekly</generator>
     <ttl>1440</ttl>
     <atom:link
@@ -24,6 +24,45 @@
       <width>144</width>
       <height>144</height>
     </image>
+
+    <item>
+      <title>三号设计周刊 Vol.48</title>
+      <link>https://sanhao-design-weekly.pages.dev/?issue=48</link>
+      <guid isPermaLink="true">https://sanhao-design-weekly.pages.dev/?issue=48</guid>
+      <pubDate>Sun, 06 Dec 2026 21:56:37 +0800</pubDate>
+      <description><![CDATA[
+        本期整理 16 条年度报告观察、视觉品牌、AI 产品与设计研究，
+        关注 Spotify Wrapped、Apple Replay、Pantone Aqua Splash、手工创意与年度精选。
+      ]]></description>
+      <content:encoded><![CDATA[
+        <p>十二月的设计回顾与新发现。本期开始增加「2026 App 年度报告观察」专栏。</p>
+        <ul>
+          <li><a href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/">Spotify Wrapped 2026：让音乐数据成为个人故事</a></li>
+          <li><a href="https://www.apple.com/tw/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/">Apple Music Replay ’26：不止于一年的音乐回忆</a> · <a href="https://replay.music.apple.com/">补充链接</a></li>
+          <li><a href="https://blog.youtube/news-and-events/youtube-recap-2026/">YouTube &amp; YouTube Music：年度兴趣与音乐回顾</a> · <a href="https://music.youtube.com/recap">补充链接</a></li>
+          <li><a href="https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/">Apple Podcasts 首次推出年度报告</a></li>
+          <li><a href="https://wikimediafoundation.org/what-we-do/wikipedia-year-in-review/">Wikipedia Year in Review：记录一年的知识探索</a></li>
+          <li><a href="https://newsroom-deezer.com/2026/11/my-deezer-year-global-music/">Deezer &amp; Amazon Music：年度报告的不同表达</a> · <a href="https://www.aboutamazon.com/news/entertainment/amazon-music-delivered-streaming-insights">补充链接</a></li>
+          <li><a href="https://www.pantone.com/color-of-the-year/2027">Pantone 公布 2027 年度代表色：Aqua Splash</a> · <a href="https://www.pantone.com/na/en-us/articles/color-of-the-year/pantone-color-of-the-year-2027-aqua-splash-color-palettes">补充链接</a></li>
+          <li><a href="https://vimeo.com/1249503091">BUCK：一场关于手工创意的动画实验</a></li>
+          <li><a href="https://bpando.org/2026/12/01/smith-diction-gives-pennsylvania-horticultural-society-an-iconic-identity-thats-built-to-bloom/">一个拥有近 200 年历史的园艺机构品牌焕新</a></li>
+          <li><a href="https://bpando.org/2026/12/02/roots-before-rockets-lot61-coffee-packaging/">LOT61：从城市文化中寻找品牌设计的根</a></li>
+          <li><a href="https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai">Sans AI：一款试图抵抗 AI 读取的字体</a></li>
+          <li><a href="https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/">Figma：如何避免 AI 让设计系统逐渐失控？</a></li>
+          <li><a href="https://mp.weixin.qq.com/s/mAeC7NnNPMk0-TZD9IJoAw">抖音正式推出 CLI，向 AI Agent 开放产品能力</a></li>
+          <li><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">OpenAI Dots：从 AI 对话工具到持续工作的个人助理</a></li>
+          <li><a href="https://www.dandad.org/insights/learning/emerging-creative-report">D&amp;AD 2026 创意人才报告：正在变化的设计职业入口</a></li>
+          <li><a href="https://www.apple.com/hk/en/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/">Apple 公布 2026 年度最佳 App 与游戏</a></li>
+        </ul>
+        <p><a href="https://inspo-design.pages.dev/?tab=app-recap">查看历年 App 年度报告合集</a></p>
+        <p><a href="https://www.yuque.com/zhanglaosan-bz7nq/blot0b/sgqeo74svvvrps4n?singleDoc">阅读语雀完整原刊</a></p>
+      ]]></content:encoded>
+      <enclosure
+        url="https://sanhao-design-weekly.pages.dev/assets/vol48-spotify-wrapped.png"
+        length="1472119"
+        type="image/png"
+      />
+    </item>
 
     <item>
       <title>三号设计周刊 Vol.47</title>

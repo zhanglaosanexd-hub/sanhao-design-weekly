@@ -803,6 +803,19 @@ body.story-preview-open {
   line-height: 1.8;
 }
 
+.story-preview__related:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  font-size: 13px;
+}
+
+.story-preview__related a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .story-preview__meta {
   margin: 4px 0 0;
   border-top: var(--line);

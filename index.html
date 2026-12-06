@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="application-version" content="0.5.23" />
+    <meta name="application-version" content="0.5.24" />
     <meta
       name="description"
       content="三号设计周刊网页原型，以报刊式编辑结构呈现一周设计观察。"
     />
-    <title>三号设计周刊 · Vol.47</title>
+    <title>三号设计周刊 · Vol.48</title>
     <link
       rel="alternate"
       type="application/rss+xml"
@@ -43,7 +43,7 @@
       type="font/ttf"
       crossorigin
     />
-    <link rel="stylesheet" href="./styles.css?v=0.5.23" />
+    <link rel="stylesheet" href="./styles.css?v=0.5.24" />
     <script>
       if ("fonts" in document && document.fonts.load) {
         Promise.race([
@@ -82,7 +82,8 @@
           <label class="issue-control">
             <span>2026</span>
             <select id="issue-select" aria-label="选择周刊期数">
-              <option value="47" selected>Vol.47（最新）</option>
+              <option value="48" selected>Vol.48（最新）</option>
+              <option value="47">Vol.47</option>
               <option value="46">Vol.46</option>
               <option value="45">Vol.45</option>
               <option value="44">Vol.44</option>
@@ -110,7 +111,7 @@
             </select>
           </label>
           <p>资讯 · 工具 · 阅读 · UX Bites</p>
-          <time data-date datetime="2026-11-30">2026 年 11 月 30 日 / 星期一</time>
+          <time data-date datetime="2026-12-06">2026 年 12 月 6 日 / 星期日</time>
         </div>
       </header>
 
@@ -118,8 +119,8 @@
         <p class="section-label">THIS WEEK'S EDIT</p>
         <div>
           <p class="edition-intro__meta">
-            <span data-issue>ISSUE 047</span>
-            <span data-range>11.23—11.29</span>
+            <span data-issue>ISSUE 048</span>
+            <span data-range>11.30—12.06</span>
           </p>
           <h1 id="edition-title" data-headline>
             碎片带来灵感，<br />整理形成认知，连接构成体系。
@@ -167,7 +168,7 @@
           <h2>每周三件事：观察、筛选、重新连接。</h2>
         </div>
         <p class="footer__status" id="issue-status" aria-live="polite">
-          当前展示 Vol.47 · 2026.11.23—11.29
+          当前展示 Vol.48 · 2026.11.30—12.06
         </p>
       </footer>
 
@@ -234,7 +235,7 @@
           </span>
           <span class="reaction-button__copy">
             <strong>给本期点个赞</strong>
-            <span id="like-count" data-like-label>周刊累计收到864个赞</span>
+            <span id="like-count" data-like-label>周刊累计收到912个赞</span>
             <small data-like-hint>轻点点赞 · 长按触发礼花</small>
           </span>
         </button>
@@ -261,6 +262,7 @@
           <h2 id="story-preview-title" data-preview-title></h2>
           <p class="story-preview__author" data-preview-author></p>
           <p class="story-preview__description" data-preview-description></p>
+          <nav class="story-preview__related" data-preview-related aria-label="内容补充链接" hidden></nav>
           <dl class="story-preview__meta">
             <div>
               <dt>Source</dt>
@@ -289,6 +291,6 @@
       </div>
     </dialog>
 
-    <script src="./script.js?v=0.5.23"></script>
+    <script src="./script.js?v=0.5.24"></script>
   </body>
 </html>
